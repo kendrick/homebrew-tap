@@ -1,28 +1,28 @@
 class Ltm < Formula
   desc "Org-level memory for coding agents: query a Bank, hydrate Proposals, and promote decisions"
   homepage "https://github.com/kendrick/long-term-memory-kit"
-  version "0.3.0"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/kendrick/long-term-memory-kit/releases/download/v0.3.0/ltm-darwin-arm64"
-      sha256 "58a8b3672ddf5a1a0d4503e4b376e0bd268bd8b9bdab7448fdecd160917c9ca1"
+      url "https://github.com/kendrick/long-term-memory-kit/releases/download/v0.4.0/ltm-darwin-arm64"
+      sha256 "16ad845fedfa85b901860ba96e5cc1cdd4b931a4c192f174b04805cac769f257"
     end
     on_intel do
-      url "https://github.com/kendrick/long-term-memory-kit/releases/download/v0.3.0/ltm-darwin-x64"
-      sha256 "1fda0e7321e957edfd4cb5358fbf1198961c6e473a6e5a091efaccb57f42b6da"
+      url "https://github.com/kendrick/long-term-memory-kit/releases/download/v0.4.0/ltm-darwin-x64"
+      sha256 "ce9be4ce761bde17b80cfd04b63eef892952b1eda132fb990b3a120815253f31"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/kendrick/long-term-memory-kit/releases/download/v0.3.0/ltm-linux-arm64"
-      sha256 "b8b13c3cf42a69a5a687bb35dd8c47000e7e69bc780245c01f949d0ab7622b9f"
+      url "https://github.com/kendrick/long-term-memory-kit/releases/download/v0.4.0/ltm-linux-arm64"
+      sha256 "0046742ee69cfd18f5587c8f9aadbd8512f5ed8e92286a9a9ff7646c9dcfac34"
     end
     on_intel do
-      url "https://github.com/kendrick/long-term-memory-kit/releases/download/v0.3.0/ltm-linux-x64"
-      sha256 "11918f51034829cfc76f9400b784b83bed0df79bbf51d461756e2064d5d40727"
+      url "https://github.com/kendrick/long-term-memory-kit/releases/download/v0.4.0/ltm-linux-x64"
+      sha256 "4f2f3f79552ba3e6c8c4d585f9533fed3deb76db7489e6afe3715d2532c52ab7"
     end
   end
 
