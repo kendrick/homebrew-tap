@@ -1,0 +1,30 @@
+name: Bump third-party casks
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "25 14 * * *"
+
+permissions: {}
+
+jobs:
+  autobump:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - name: Set up Homebrew
+        uses: Homebrew/actions/setup-homebrew@adc387859055a3361ce97cd8b835d79563269a3f # 2026.12.21.1
+
+      - name: Set up git
+        id: git
+        uses: Homebrew/actions/git-user-config@adc387859055a3361ce97cd8b835d79563269a3f # 2026.12.21.1
+
+      # Name the cask so this job never bumps Formula/ltm.rb. The ltm release workflow writes that file.
+      - name: Bump casks
+        env:
+          HOMEBREW_GITHUB_API_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          HOMEBREW_GIT_COMMITTER_NAME: ${{ steps.git.outputs.name }}
+          HOMEBREW_GIT_COMMITTER_EMAIL: ${{ steps.git.outputs.email }}
+        run: brew bump --no-fork --open-pr --cask kendrick/tap/squish
